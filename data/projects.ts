@@ -91,6 +91,11 @@ export const companyGroups: CompanyGroup[] = [
         ],
         links: [
           {
+            label: "Website",
+            url: "https://kioscify.com/",
+            kind: "live",
+          },
+          {
             label: "Store Portal",
             url: "https://store.kioscify.com/login",
             kind: "live",
